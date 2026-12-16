@@ -1,0 +1,36 @@
+import type { Study } from '../types/clinical'
+
+export const studies: Study[] = [
+  {
+    id: 'gluco-x',
+    studyCode: 'GLX-2027-001',
+    name: 'Gluco-X',
+    indication: 'Type 2 Diabetes Mellitus',
+    phase: 'Phase II',
+    design: 'Randomized, double-blind, placebo-controlled',
+    participants: 1000,
+    endpoint: 'Change in HbA1c from baseline',
+    unit: 'Percentage points',
+    targetWeek: 24,
+    protocolVersion: '2.0',
+    sapVersion: '1.0',
+    datasetVersion: '1.0',
+    synthetic: true,
+  },
+  {
+    id: 'metabo-x',
+    studyCode: 'MBX-2027-001',
+    name: 'Metabo-X',
+    indication: 'Obesity',
+    phase: 'Phase II',
+    design: 'Randomized, double-blind, placebo-controlled',
+    participants: 600,
+    endpoint: 'Change in body weight from baseline',
+    unit: 'kg',
+    targetWeek: 52,
+    protocolVersion: '1.0',
+    sapVersion: '1.0',
+    datasetVersion: '1.0',
+    synthetic: true,
+  },
+]
