@@ -16,7 +16,7 @@ workflow that integrates LLM-assisted reasoning, controlled
 statistical computation, human oversight, and evidence-based
 trial planning.
 
-![EvidenceIQ Clinical Analysis Review Workflow](docs/EvidenceIQ Clinical Review Workflow.png)
+![EvidenceIQ Clinical Analysis Review Workflow](docs/EvidenceIQ-Clinical-Review-Workflow.png)
 
 *Figure 1. Proposed EvidenceIQ clinical analysis review
 workflow, including analytical decision gates, human approval,
