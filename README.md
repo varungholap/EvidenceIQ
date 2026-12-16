@@ -9,6 +9,53 @@ Developed by **Varun Gholap** for the **JPM 2027 Clinical Dev Benchmark Challeng
 EvidenceIQ is a human-supervised clinical intelligence platform designed to help biostatisticians investigate clinical data discrepancies, review statistical evidence, interpret treatment effects and explore evidence-based future trial strategies.
 
 Its central objective is to connect clinical data integrity with statistical reliability and subsequent clinical development decisions.
+## Proposed Clinical Analysis Review Workflow
+
+EvidenceIQ follows a six-stage clinical analysis review
+workflow that integrates LLM-assisted reasoning, controlled
+statistical computation, human oversight, and evidence-based
+trial planning.
+
+![EvidenceIQ Clinical Analysis Review Workflow](docs/clinical-review-workflow.webp)
+
+*Figure 1. Proposed EvidenceIQ clinical analysis review
+workflow, including analytical decision gates, human approval,
+data revalidation, and evidence reporting.*
+
+### Workflow Components
+
+| Stage | Module | Purpose |
+|---|---|---|
+| 01 | Study Configuration | Establish protocol and SAP requirements |
+| 02 | Data Integrity & Impact | Investigate discrepancies and analytical consequences |
+| 03 | Clinical Analysis Review | Review efficacy, subgroup effects, and sensitivity |
+| 04 | Population Assessment | Evaluate population characteristics and enrollment strategies |
+| 05 | Future Trial Outlook | Explore conditional trial planning scenarios |
+| 06 | Evidence & Reports | Generate traceable, expert-reviewed evidence dossiers |
+
+> **Implementation status:** The Stage 1 prototype demonstrates
+> this workflow using synthetic clinical data, illustrative
+> statistical estimates, deterministic interpretations, and
+> an interactive planning calculator. Live LLM integration
+> and participant-level statistical analysis are proposed
+> for Stage 2.
+
+## Live Interactive Demo
+
+[Launch EvidenceIQ](https://evidence-iq-ebon.vercel.app/)
+
+Explore the interactive Stage 1 prototype using two
+synthetic clinical trial scenarios:
+
+- Gluco-X: Type 2 diabetes — HbA1c
+- Metabo-X: Obesity — body weight
+
+No installation or API key is required.
+
+**Note:** This Stage 1 prototype demonstrates the proposed
+clinical workflow using synthetic data, illustrative
+statistical estimates, and deterministic interpretations.
+Live LLM integration is proposed for future development.
 
 ## Core Capabilities
 
