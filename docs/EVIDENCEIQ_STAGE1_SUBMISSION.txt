@@ -1,0 +1,20 @@
+EVIDENCEIQ — STAGE 1 SUBMISSION
+
+JPM 2027 Clinical Dev Benchmark Challenge
+Track: Clinical Data Analysis
+Participant: Varun Gholap
+Submission Date: December 16, 2026
+
+LIVE INTERACTIVE PROTOTYPE
+https://evidence-iq-ebon.vercel.app/
+
+PUBLIC GITHUB REPOSITORY
+https://github.com/varungholap/EvidenceIQ
+
+PROJECT DOCUMENTATION
+https://github.com/varungholap/EvidenceIQ/tree/main/docs
+
+DEMONSTRATION INSTRUCTIONS
+Please refer to the accompanying EVIDENCEIQ_UserGuide.pdf for a guided walkthrough of the interactive prototype.
+
+The Stage 1 prototype uses synthetic clinical data, illustrative statistical estimates, deterministic interpretations and interactive planning calculations. Live LLM integration and participant-level statistical analysis are proposed for subsequent development stages.
